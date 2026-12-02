@@ -21,9 +21,9 @@ def _color(node, index):
 # Picks one of the three indexed colors
 def _color_index(node):
     name = node.upper()
-    if "R" in name:
+    if "_R_" in name:
         return RED
-    if "L" in name:
+    if "_L_" in name:
         return BLUE
     return YELLOW
 
